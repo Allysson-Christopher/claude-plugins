@@ -1,0 +1,15 @@
+{
+  "name": "teste-web",
+  "description": "Catalogo de teste: prova a instalacao de um plugin pela tela do Claude Code, com o pacote vindo do npm.",
+  "owner": { "name": "Allysson Christopher" },
+  "plugins": [
+    {
+      "name": "teste-npm",
+      "description": "Plugin minimo de teste. O conteudo vem do registro publico do npm.",
+      "source": {
+        "source": "npm",
+        "package": "@allysson-christopher/claude-plugin-teste"
+      }
+    }
+  ]
+}
